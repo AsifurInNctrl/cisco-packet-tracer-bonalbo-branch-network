@@ -1,0 +1,114 @@
+!
+version 15.0
+no service timestamps log datetime msec
+no service timestamps debug datetime msec
+no service password-encryption
+!
+hostname S1
+!
+spanning-tree mode pvst
+spanning-tree extend system-id
+!
+vlan 10
+name ADMIN_IT
+!
+vlan 20
+name FINANCE_HR
+!
+vlan 30
+name CUSTOMER_SERVICE
+!
+ip dhcp snooping
+ip dhcp snooping vlan 10,20,30
+!
+interface FastEthernet0/1
+description 802.1Q_TRUNK_TO_R1_GIGABITETHERNET0/0
+switchport mode trunk
+switchport trunk allowed vlan 10,20,30
+ip dhcp snooping trust
+!
+interface FastEthernet0/2
+description ADMIN_IT_PC1
+switchport access vlan 10
+switchport mode access
+spanning-tree portfast
+spanning-tree bpduguard enable
+!
+interface FastEthernet0/3
+description ADMIN_IT_PRINTER1
+switchport access vlan 10
+switchport mode access
+spanning-tree portfast
+spanning-tree bpduguard enable
+!
+interface FastEthernet0/4
+description ADMIN_IT_ACCESS_POINT1
+switchport access vlan 10
+switchport mode access
+spanning-tree portfast
+spanning-tree bpduguard enable
+!
+interface FastEthernet0/5
+description FINANCE_HR_PC2
+switchport access vlan 20
+switchport mode access
+spanning-tree portfast
+spanning-tree bpduguard enable
+!
+interface FastEthernet0/6
+description FINANCE_HR_PRINTER2
+switchport access vlan 20
+switchport mode access
+spanning-tree portfast
+spanning-tree bpduguard enable
+!
+interface FastEthernet0/7
+description FINANCE_HR_ACCESS_POINT2
+switchport access vlan 20
+switchport mode access
+spanning-tree portfast
+spanning-tree bpduguard enable
+!
+interface FastEthernet0/8
+description CUSTOMER_SERVICE_PC3
+switchport access vlan 30
+switchport mode access
+spanning-tree portfast
+spanning-tree bpduguard enable
+!
+interface FastEthernet0/9
+description CUSTOMER_SERVICE_PRINTER3
+switchport access vlan 30
+switchport mode access
+spanning-tree portfast
+spanning-tree bpduguard enable
+!
+interface FastEthernet0/10
+description CUSTOMER_SERVICE_ACCESS_POINT3
+switchport access vlan 30
+switchport mode access
+spanning-tree portfast
+spanning-tree bpduguard enable
+!
+interface range FastEthernet0/11 - 24
+description UNUSED_PORT_DISABLED
+shutdown
+!
+interface range GigabitEthernet0/1 - 2
+description UNUSED_PORT_DISABLED
+shutdown
+!
+interface Vlan1
+no ip address
+shutdown
+!
+line con 0
+!
+line aux 0
+!
+line vty 0 4
+login
+line vty 5 15
+login
+!
+end
