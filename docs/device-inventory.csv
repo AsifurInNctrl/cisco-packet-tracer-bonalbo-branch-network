@@ -1,0 +1,20 @@
+Device name,Packet Tracer model,Role,Department / notes,VLAN
+R1,Cisco 2911,Router,"Core gateway, DHCP and inter-VLAN routing",—
+S1,Cisco 2960-24TT,Switch,Access switch and 802.1Q trunk,—
+PC 1,PC-PT,Wired PC,Admin / IT,VLAN 10
+Printer 1,Printer-PT,Printer,Admin / IT,VLAN 10
+Access Point 1,AccessPoint-PT,Wireless AP,Admin / IT · SSID Admin,VLAN 10
+Laptop 1,Laptop-PT,Wireless client,Admin / IT,VLAN 10
+Smartphone 1,SMARTPHONE-PT,Wireless client,Admin / IT,VLAN 10
+PC 2,PC-PT,Wired PC,Finance / HR,VLAN 20
+Printer 2,Printer-PT,Printer,Finance / HR,VLAN 20
+Access Point 2,AccessPoint-PT,Wireless AP,Finance / HR · SSID Finance,VLAN 20
+Laptop 2,Laptop-PT,Wireless client,Finance / HR,VLAN 20
+Laptop 3,Laptop-PT,Wireless client,Finance / HR,VLAN 20
+Tablet 1,TabletPC-PT,Wireless client,Finance / HR,VLAN 20
+PC 3,PC-PT,Wired PC,Customer Service,VLAN 30
+Printer 3,Printer-PT,Printer,Customer Service,VLAN 30
+Access Point 3,AccessPoint-PT,Wireless AP,Customer Service · SSID Customer services,VLAN 30
+Laptop 4,Laptop-PT,Wireless client,Customer Service,VLAN 30
+Tablet 2,TabletPC-PT,Wireless client,Customer Service,VLAN 30
+Power Distribution Device0,Power Distribution Device,Power device,Physical workspace,—
