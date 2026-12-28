@@ -7,7 +7,7 @@ I designed this branch-office LAN for Ridoine Company's proposed Bonalbo branch 
 
 ## Topology
 
-![Cisco Packet Tracer topology: one router, one switch and three departmental VLANs](assets/topology-overview.jpg)
+![Cisco Packet Tracer topology: one router, one switch and three departmental VLANs](assets/topology-overview.svg)
 
 **How traffic moves:** End devices connect to S1 in their department's VLAN. The trunk between S1 `Fa0/1` and R1 `Gi0/0` carries VLANs 10, 20, and 30. R1's three subinterfaces route traffic between the departmental networks.
 
