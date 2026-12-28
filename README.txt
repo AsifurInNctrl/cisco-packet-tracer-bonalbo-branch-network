@@ -58,7 +58,7 @@ The branch is modelled as an independent LAN. There is no WAN/ISP link, NAT, DNS
 FILES
 Bonalbo_Branch_Network_Cisco_Packet_Tracer.pkt - editable Packet Tracer project.
 README.md - full project documentation.
-assets/topology-overview.jpg - topology screenshot.
+assets/topology-overview.svg - topology screenshot.
 configs/ - R1 and S1 saved CLI configurations.
 docs/ - addressing, design review, and verification notes.
 
