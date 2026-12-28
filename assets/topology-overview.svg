@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+<title id="title">Bonalbo branch Cisco Packet Tracer network topology</title>
+<desc id="desc">Cisco 2911 router connected by an 802.1Q trunk to a Cisco 2960 switch, which connects three departmental VLANs and their access points, wired devices and wireless clients.</desc>
+<defs>
+  <style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#172033}
+    .small{font-size:15px}.label{font-size:18px;font-weight:700}.head{font-size:24px;font-weight:700}
+    .muted{fill:#526077}.wire{stroke:#334155;stroke-width:4;fill:none}
+    .panel{stroke-width:2}.device{fill:#fff;stroke:#64748b;stroke-width:2}
+    .client{fill:#fff;stroke:#94a3b8;stroke-width:1.5}
+  </style>
+</defs>
+<rect width="1200" height="650" fill="#f8fafc"/>
+<text x="600" y="42" text-anchor="middle" class="head">Bonalbo Branch Network Infrastructure</text>
+<text x="600" y="68" text-anchor="middle" class="small muted">Cisco Packet Tracer · Router-on-a-Stick · Three Department VLANs</text>
+
+<!-- Core -->
+<rect x="485" y="92" width="230" height="82" rx="14" class="device"/>
+<circle cx="522" cy="132" r="19" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<path d="M510 132h24M522 120v24M515 125l14 14M529 125l-14 14" stroke="#2563eb" stroke-width="2" fill="none"/>
+<text x="560" y="126" class="label">R1 · Cisco 2911</text>
+<text x="560" y="150" class="small muted">VLAN gateways · DHCP · Routing</text>
+
+<path d="M600 174V226" class="wire"/>
+<text x="615" y="205" class="small muted">802.1Q</text>
+<rect x="455" y="226" width="290" height="74" rx="12" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+<rect x="477" y="250" width="36" height="26" rx="4" fill="#475569"/>
+<g fill="#cbd5e1"><circle cx="484" cy="263" r="2"/><circle cx="494" cy="263" r="2"/><circle cx="504" cy="263" r="2"/></g>
+<text x="530" y="256" class="label">S1 · Cisco 2960-24TT</text>
+<text x="530" y="280" class="small muted">Access switching · VLAN trunk</text>
+
+<path d="M600 300V330M190 330H1010M190 330V366M600 330V366M1010 330V366" class="wire"/>
+<circle cx="190" cy="330" r="5" fill="#334155"/><circle cx="600" cy="330" r="5" fill="#334155"/><circle cx="1010" cy="330" r="5" fill="#334155"/>
+
+<!-- Panels -->
+<rect x="35" y="366" width="350" height="242" rx="14" fill="#fef9c3" stroke="#eab308" class="panel"/>
+<rect x="425" y="366" width="350" height="242" rx="14" fill="#fae8ff" stroke="#d946ef" class="panel"/>
+<rect x="815" y="366" width="350" height="242" rx="14" fill="#cffafe" stroke="#06b6d4" class="panel"/>
+
+<text x="55" y="398" class="label">Admin / IT · VLAN 10</text>
+<text x="55" y="422" class="small muted">192.168.1.0/26 · GW 192.168.1.1</text>
+<text x="445" y="398" class="label">Finance / HR · VLAN 20</text>
+<text x="445" y="422" class="small muted">192.168.1.64/26 · GW 192.168.1.65</text>
+<text x="835" y="398" class="label">Customer Service · VLAN 30</text>
+<text x="835" y="422" class="small muted">192.168.1.128/26 · GW 192.168.1.129</text>
+
+<!-- Department device icons and labels -->
+<g>
+  <rect x="62" y="452" width="82" height="42" rx="7" class="device"/><text x="103" y="478" text-anchor="middle" class="small">PC + Printer</text>
+  <rect x="159" y="452" width="82" height="42" rx="7" class="device"/><text x="200" y="478" text-anchor="middle" class="small">Access Point</text>
+  <path d="M200 494V519" stroke="#64748b" stroke-width="2" stroke-dasharray="4 4"/>
+  <rect x="66" y="524" width="268" height="56" rx="8" class="client"/><text x="200" y="547" text-anchor="middle" class="small">Wireless clients</text><text x="200" y="568" text-anchor="middle" class="small muted">Laptop 1 · Smartphone 1</text>
+</g>
+<g>
+  <rect x="452" y="452" width="82" height="42" rx="7" class="device"/><text x="493" y="478" text-anchor="middle" class="small">PC + Printer</text>
+  <rect x="549" y="452" width="82" height="42" rx="7" class="device"/><text x="590" y="478" text-anchor="middle" class="small">Access Point</text>
+  <path d="M590 494V519" stroke="#64748b" stroke-width="2" stroke-dasharray="4 4"/>
+  <rect x="456" y="524" width="268" height="56" rx="8" class="client"/><text x="590" y="547" text-anchor="middle" class="small">Wireless clients</text><text x="590" y="568" text-anchor="middle" class="small muted">Laptop 2 · Laptop 3 · Tablet 1</text>
+</g>
+<g>
+  <rect x="842" y="452" width="82" height="42" rx="7" class="device"/><text x="883" y="478" text-anchor="middle" class="small">PC + Printer</text>
+  <rect x="939" y="452" width="82" height="42" rx="7" class="device"/><text x="980" y="478" text-anchor="middle" class="small">Access Point</text>
+  <path d="M980 494V519" stroke="#64748b" stroke-width="2" stroke-dasharray="4 4"/>
+  <rect x="846" y="524" width="268" height="56" rx="8" class="client"/><text x="980" y="547" text-anchor="middle" class="small">Wireless clients</text><text x="980" y="568" text-anchor="middle" class="small muted">Laptop 4 · Tablet 2</text>
+</g>
+
+<text x="600" y="632" text-anchor="middle" class="small muted">Each department uses a separate access VLAN and /26 subnet. Inter-VLAN traffic is routed by R1.</text>
+</svg>
